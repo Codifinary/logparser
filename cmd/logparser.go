@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coroot/logparser"
+	"github.com/codifinary/logparser"
 )
 
 func main() {

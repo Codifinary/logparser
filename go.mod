@@ -1,4 +1,4 @@
-module github.com/coroot/logparser
+module github.com/codifinary/logparser
 
 go 1.21
 

@@ -2,11 +2,12 @@ package logparser
 
 import (
 	"context"
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 )
 
 func writeByLine(m *MultilineCollector, data string, ts time.Time) []Message {
@@ -367,8 +368,8 @@ net/http.(*conn).serve.func1()
         /Users/user/sdk/go1.21.3/src/net/http/server.go:1868 +0xb0
 panic({0x103383820?, 0x103ba2fa0?})
         /Users/user/sdk/go1.21.3/src/runtime/panic.go:920 +0x26c
-github.com/coroot/coroot/api.(*Api).App(0x1034cd180?, {0x1034cab30, 0x1400239a0e0}, 0x1032707e0?)
-        /Users/user/coroot/coroot/api/api.go:377 +0x228
+github.com/codifinary/codexray/api.(*Api).App(0x1034cd180?, {0x1034cab30, 0x1400239a0e0}, 0x1032707e0?)
+        /Users/user/codifinary/codexray/api/api.go:377 +0x228
 net/http.HandlerFunc.ServeHTTP(0x140030e0800?, {0x1034cab30?, 0x1400239a0e0?}, 0x0?)
         /Users/user/sdk/go1.21.3/src/net/http/server.go:2136 +0x38
 github.com/gorilla/mux.(*Router).ServeHTTP(0x140000fa180, {0x1034cab30, 0x1400239a0e0}, 0x140030e0600)

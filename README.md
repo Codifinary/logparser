@@ -1,12 +1,12 @@
 # Logparser
 
-*Logparser* is a log parsing library used by [node-agent](https://github.com/coroot/coroot-node-agent) and [aws-agent](https://github.com/coroot/coroot-aws-agent) to extract metrics from unstructured logs.
+*Logparser* is a log parsing library used by [node-agent](https://github.com/codifinary/codexary-node-agent) and [aws-agent](https://github.com/codifinary/codexray-aws-agent) to extract metrics from unstructured logs.
 Also in this repository, you can find a CLI tool that calculates a log summary from `stdin`.
 
 ## Run
 
 ```shell
-cat some.log | docker run -i --rm ghcr.io/coroot/logparser
+cat some.log | docker run -i --rm ghcr.io/codifinary/logparser
 ```
 
 ## Sample output
@@ -34,4 +34,4 @@ cat some.log | docker run -i --rm ghcr.io/coroot/logparser
 
 ## License
 
-Logparser is licensed under the [Apache License, Version 2.0](https://github.com/coroot/logparser/blob/main/LICENSE).
+Logparser is licensed under the [Apache License, Version 2.0](https://github.com/codifinary/logparser/blob/main/LICENSE).
