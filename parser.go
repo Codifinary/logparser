@@ -111,7 +111,7 @@ func (p *Parser) inc(msg Message) {
 		}
 	}
 	if p.onMsgCb != nil {
-		p.onMsgCb(msg.Timestamp, msg.Level, key.hash, msg.Content)
+		p.onMsgCb(msg.Timestamp, msg.Level, stat.pattern.Hash(), msg.Content)
 	}
 	stat.messages++
 }
